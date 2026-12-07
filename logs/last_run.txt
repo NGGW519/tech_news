@@ -1,8 +1,8 @@
-run_at: 2026-11-30T13:11:58+09:00
-week: 11월 4주 (11/23~11/29)
+run_at: 2026-12-07T13:15:35+09:00
+week: 12월 1주 (11/30~12/06)
 domestic: 5
 overseas: 5
 summary: gemini 10 / fallback 0
 status: published
-notion: https://www.notion.so/41389209382a810cb031e36049d7c81e#42889209382a81318609ca163a462869
+notion: https://www.notion.so/42f89209382a81429088cec3bd01ffb4#42f89209382a810fba78ee4a004ab7a4
 failures: -
